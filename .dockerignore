@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.env.*
+node_modules
+vendor
+bootstrap/cache/*.php
+public/hot
+public/build
+public/storage
+storage/logs/*.log
+*.log
+docker-compose*.yml
+.dockerignore
+README.md
